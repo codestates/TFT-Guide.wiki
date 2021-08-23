@@ -1,0 +1,13 @@
+- 홈
+- 팀
+  - [WorkLog](https://github.com/codestates/TFT-Guide/wiki/%ED%8F%AC%EC%A7%80%EC%85%98-&-WorkLog)
+  - Rule
+- 기획
+  - Requirements  
+  - DB schema  
+  - Prototype  
+  - Wireframe  
+  - UI Design  
+  - Final App View  
+  - API  
+  - FlowChart  
