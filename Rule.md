@@ -17,7 +17,7 @@
 ```
 
 ### **`Commit message, Issue message 형식`**
-- [커밋컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
+- [커밋 컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
 ![image](https://user-images.githubusercontent.com/38288479/130414412-1af4056f-178e-4fa2-821e-1fe6fc3dd0ca.png)
 
 
@@ -29,8 +29,10 @@
   - ex) feat/login
 
 ### `Code Formatter`
-
-- ESLint & Prettier
+- client
+  - [Prettier](https://developer0809.tistory.com/86)
+- server
+  - [Prettier & ESLint](https://velog.io/@josworks27/ESLint-Prettier-%EC%84%A4%EC%A0%95-%EB%B0%B1%EC%97%94%EB%93%9C)
 
 ### `주석`
 
