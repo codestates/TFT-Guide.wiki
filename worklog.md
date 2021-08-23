@@ -1,4 +1,2 @@
-민병대: frontend
-김호진: frontend
-정지찬: frontend
-윤현섭: backend
+FE `김호진`  `민병대`  `정지찬`  
+BE `윤현섭`
