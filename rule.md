@@ -7,7 +7,6 @@
 - [참고 자료](https://gitmoji.carloscuesta.me/)
 - [https://overcome-the-limits.tistory.com/entry/협업-협업을-위한-기본적인-git-커밋컨벤션-설정하기](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a576583c-11b6-4a1d-bd55-7b52fa5f9e05/Untitled.png)
 
 ### **`branch 이름 형식`**
 
