@@ -1,22 +1,31 @@
 ### **`PR 형식`**
+- 제목
+  - Client / feat:login, logout, {그 외 작업한 기능}
+- 본문(PR_TEMPLATE.md)
+```
+## 개요
+내용을 적어주세요.
 
-- Client / feat:login, logout
+## 작업사항
+내용을 적어주세요.
+
+## 변경로직
+내용을 적어주세요.
+```
 
 ### **`Commit message, Issue message 형식`**
-
-- [참고 자료](https://gitmoji.carloscuesta.me/)
-- [https://overcome-the-limits.tistory.com/entry/협업-협업을-위한-기본적인-git-커밋컨벤션-설정하기](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+- [커밋컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
 ![image](https://user-images.githubusercontent.com/38288479/130414412-1af4056f-178e-4fa2-821e-1fe6fc3dd0ca.png)
 
 
 
-### **`branch 이름 형식`**
+### **`Branch 이름 형식`**
 
-- [참고 자료](https://hyeran-story.tistory.com/99)
-- [https://velog.io/@kim-jaemin420/Git-branch-naming](https://velog.io/@kim-jaemin420/Git-branch-naming) branch 네이밍 규칙
-- feat/{기능요약}  ex) feat/login
+- [Branch 형식 참고링크](https://velog.io/@kim-jaemin420/Git-branch-naming)  <br/>
+- feat/{기능요약}
+  - ex) feat/login
 
-### `코드 빌더`
+### `Code Formatter`
 
 - ESLint & Prettier
 
