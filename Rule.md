@@ -1,3 +1,12 @@
+### **`Communication`**
+- 하루 한 번 이상 미팅진행하기
+- 진행상황 공유하기
+- 팀원이 잘한점을 칭찬해주기 
+
+### **`Commit message, Issue message 형식`**
+- [커밋 컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
+![image](https://user-images.githubusercontent.com/38288479/130414412-1af4056f-178e-4fa2-821e-1fe6fc3dd0ca.png)
+
 ### **`PR 형식`**
 - 제목
   - Client / feat:login, logout, {그 외 작업한 기능}
@@ -16,9 +25,14 @@
 ## 스크린샷(optional)
 ```
 
-### **`Commit message, Issue message 형식`**
-- [커밋 컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
-![image](https://user-images.githubusercontent.com/38288479/130414412-1af4056f-178e-4fa2-821e-1fe6fc3dd0ca.png)
+### `Merge 규칙`
+
+- merge를 하기 전에 합의를 하고 한다.
+- 완성된 코드만 merge하기로 한다.
+- 구현을 완성하지 못했을때는 코드 리뷰 시간때 진행한 만큼만 리뷰한다.
+
+
+
 
 
 
@@ -94,9 +108,7 @@ if (age > 20) {
 어노테이션은 코드에 추가적인 설명을 더한다. 한 단어이며 그 뒤에 콜론이 붙이기.
 
 - TODO : 코드를 다 작성하지 않음. 다음에 작성할 내용이 반드시 기술되어 있어야 한다.
-- HACK : 어거지(임시변통)으로 해결한 코드. 핵을 왜 사용했는지 정보가 있어야하며, 더 나은 방법으로 해결할 수 있음을 뜻한다.
-- XXX : 코드에 문제가 있어 가능한 빨리 수정되야 함을 의미.
-- FIXME : 코드에 문제가 있어 수정해야하지만 XXX보다는 덜 중요하다.
+- FIXME : 코드에 문제가 있어 수정해야한다.
 - REVIEW : 변경 가능성이 있거나 더 나은 방법이 있을 수 있음으로 리뷰가 필요한 코드를 의미.
 
 ### `리터럴`
@@ -125,27 +137,24 @@ if (age > 20) {
 - 화살표 함수를 써서 만들때는 괄호를 띄어 쓴다.
 
 ```jsx
-function get() {
-  return "";
+function getName() {
+  return "codestates";
 }
 
-const get = () => {
-}
+const getName = () => "codestates"
 ```
 
 - 앞에 행동과 뒤에 변하는 값을 넣는다. ex)getPropety, readGameStatus
 
-### **`파일 & 생성자 이름 - Pascal-case`**
+# TODO
+### **`폴더 & 파일명 컨벤션 Pascal-case`**
 
-- ClientSide
+- Client
+  - aa
+- Server
+  - bb
 
-### **`node & npm 버전 통일`**
+### **`Node & npm 버전 통일`**
 
 - Node v14.17.5
-- NPM v6.14.14
-
-### `Merge 규칙`
-
-- merge를 하기 전에 합의를 하고 한다.
-- 완성된 코드만 merge하기로 한다.
-- 일과를 마무리 하지 못했을때는 코드 리뷰 시간때 한 만큼만 리뷰한다.
+- npm v6.14.14
