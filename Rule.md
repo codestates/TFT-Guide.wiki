@@ -1,8 +1,9 @@
 ### **`PR 형식`**
 - 제목
   - Client / feat:login, logout, {그 외 작업한 기능}
-- 본문(PR_TEMPLATE.md)
+- 본문
 ```
+## PR_TEMPLATE.md
 ## 개요
 내용을 적어주세요.
 
@@ -11,6 +12,8 @@
 
 ## 변경로직
 내용을 적어주세요.
+
+## 스크린샷(optional)
 ```
 
 ### **`Commit message, Issue message 형식`**
