@@ -3,11 +3,11 @@
 - 진행상황 공유하기
 - 팀원이 잘한점을 칭찬해주기 
 
-### **`Commit message 형식`**
+### **`Commit Message Convention`**
 - [커밋 컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
 ![image](https://user-images.githubusercontent.com/38288479/130414412-1af4056f-178e-4fa2-821e-1fe6fc3dd0ca.png)
 
-### **`PR 형식`**
+### **`PR Convention`**
 - 제목
   - Client / feat:login, logout, {그 외 작업한 기능}
 - 본문
@@ -25,18 +25,13 @@
 ## 스크린샷(optional)
 ```
 
-### `Merge 규칙`
+### `Merge Rule`
 
 - merge를 하기 전에 합의를 하고 한다.
 - 완성된 코드만 merge하기로 한다.
 - 구현을 완성하지 못했을때는 코드 리뷰 시간때 진행한 만큼만 리뷰한다.
 
-
-
-
-
-
-### **`Branch 이름 형식`**
+### **`Branch Name Convention`**
 
 - [Branch 형식 참고링크](https://velog.io/@kim-jaemin420/Git-branch-naming)  <br/>
 - feat/{기능요약}
@@ -48,7 +43,7 @@
 - server
   - [Prettier & ESLint](https://velog.io/@josworks27/ESLint-Prettier-%EC%84%A4%EC%A0%95-%EB%B0%B1%EC%97%94%EB%93%9C)
 
-### `주석`
+### `Annotation`
 
  **한 줄 주석**
 
@@ -125,12 +120,12 @@ if (age > 20) {
 
 줄이 끝나는 지점에는 세미콜론을 찍어준다.
 
-### **`변수`**
+### **`Variable Name Convention`**
 
 - 변수 이름은 camel- case를 쓴다 ex)clientLogin
 - 변수는 구체적인 의미를 가지고 있어야 한다.
 
-### `함수`
+### `Function Name Convention`
 
 - 함수 이름도 변수와 같이 camel-case를 쓴다.
 - function을 써서 함수를 만들때는 함수 앞에 괄호를 바로 붙여 쓴다.
@@ -147,14 +142,14 @@ const getName = () => "codestates"
 - 앞에 행동과 뒤에 변하는 값을 넣는다. ex)getPropety, readGameStatus
 
 # TODO
-### **`폴더 & 파일명 컨벤션 Pascal-case`**
+### **`Folder & File Name Convention`**
 
 - Client
   - aa
 - Server
   - bb
 
-### **`Node & npm 버전 통일`**
+### **`Node & npm version`**
 
 - Node v14.17.5
 - npm v6.14.14
