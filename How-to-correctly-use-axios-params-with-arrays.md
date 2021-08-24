@@ -1,5 +1,3 @@
-### How to correctly use axios params with arrays
-
 [참고링크](https://stackoverflow.com/questions/49944387/how-to-correctly-use-axios-params-with-arrays)  
 
 구현예정인 API 중 Client으로부터 전달받은 Deck 정보를 바탕으로 챔프를 추천하는 API가 있다.
