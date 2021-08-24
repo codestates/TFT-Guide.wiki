@@ -1,7 +1,11 @@
 # `로고`
+- TODO
 
 # `About`
+- TODO
 
 # `배포주소`
+- TODO
 
-# `사진 or 시연 gif`
+# `시연`
+- TODO
