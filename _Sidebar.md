@@ -3,7 +3,7 @@
   - [WorkLog](https://github.com/codestates/TFT-Guide/wiki/%ED%8F%AC%EC%A7%80%EC%85%98-&-WorkLog)
   - [Rule](https://github.com/codestates/TFT-Guide/wiki/Rule)
 - 기획
-  - [Features](https://github.com/codestates/TFT-Guide/wiki/features)
+  - [Requirements](https://github.com/codestates/TFT-Guide/wiki/Requirements)
   - DB schema  
   - Prototype  
   - Wireframe  
