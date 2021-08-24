@@ -1,0 +1,1 @@
+[참고링크](https://stackoverflow.com/questions/49944387/how-to-correctly-use-axios-params-with-arrays)
