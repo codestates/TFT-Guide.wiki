@@ -10,4 +10,4 @@
   - UI Design  
   - Final App View  
   - API  
-  - FlowChart  
+  - [FlowChart](https://github.com/codestates/TFT-Guide/wiki/FlowChart)  
