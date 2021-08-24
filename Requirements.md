@@ -1,5 +1,5 @@
 ### Bare minimum
-features
+`Features`
 
 1) 로그인 OAuth 구현
 
@@ -10,7 +10,7 @@ features
 4) 덱 정보를 저장하는 기능 구현 (최대 20개의 정보) 
 
 ### Advanced
-features
+`Features`
 
 1) 반응형 웹사이트
 
@@ -19,7 +19,7 @@ features
 3) 다크모드
 
 ### Nightmare
-features
+`Features`
 
 1) 실시간
 
