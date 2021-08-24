@@ -12,3 +12,7 @@
   - [API](https://github.com/codestates/TFT-Guide/wiki/API)  
   - [FlowChart](https://github.com/codestates/TFT-Guide/wiki/FlowChart)  
 ## :thinking: 트러블 슈팅
+<details>
+ <summary>고민한 내용들...</summary>
+ - [How to use axios params with arrays](https://github.com/codestates/TFT-Guide/wiki/ts1)
+</details>
