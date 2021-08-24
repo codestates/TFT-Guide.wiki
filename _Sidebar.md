@@ -4,7 +4,7 @@
   - [Rule](https://github.com/codestates/TFT-Guide/wiki/Rule)
 - 기획
   - [Requirements](https://github.com/codestates/TFT-Guide/wiki/Requirements)
-  - DB schema  
+  - [DB schema](https://github.com/codestates/TFT-Guide/wiki/DB-schema)  
   - Prototype  
   - [Wireframe](https://github.com/codestates/TFT-Guide/wiki/Wireframe)
   - UI Design  
