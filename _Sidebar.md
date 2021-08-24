@@ -16,5 +16,5 @@
  <summary>고민한 내용들...</summary>
 
  - [How to use axios params with arrays](https://github.com/codestates/TFT-Guide/wiki/ts1)
- - [ts2](https://github.com/codestates/TFT-Guide/wiki/ts2)
+ - [예시](https://github.com/codestates/TFT-Guide/wiki/ts2)
 </details>
