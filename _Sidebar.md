@@ -16,5 +16,4 @@
  <summary>고민한 내용들...</summary>
 
  - [How to use axios params with arrays](https://github.com/codestates/TFT-Guide/wiki/How-to-correctly-use-axios-params-with-arrays)
- - [다음 troubleshooting 제목은 `ts2` 로 페이지 만들기](https://github.com/codestates/TFT-Guide/wiki/ts2)
 </details>
