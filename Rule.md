@@ -1,7 +1,8 @@
 ### **`Communication`**
-- 하루 한 번 이상 미팅진행하기
-- 진행상황 공유하기
-- 팀원이 잘한점을 칭찬해주기 
+- 하루 한 번 이상 미팅 진행하기 :smile: 
+- 진행상황 공유하기 :handshake:
+- 팀원이 잘한 점 칭찬해주기 :clap: 
+- Discussion Driven Development :family_man_girl_boy: 
 
 ### **`Commit Message Convention`**
 - [커밋 컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
@@ -27,9 +28,9 @@
 
 ### `Merge Rule`
 
-- merge를 하기 전에 합의를 하고 한다.
-- 완성된 코드만 merge하기로 한다.
-- 구현을 완성하지 못했을때는 코드 리뷰 시간때 진행한 만큼만 리뷰한다.
+- 팀원간 `합의` 후에 merge를 진행한다.
+- 구현이 완료되었고, 팀원의 리뷰가 끝난 코드를 merge 한다.
+- 구현이 완료되지 않았더라도 작성한 부분에 대하여 코드 리뷰를 진행한다.
 
 ### **`Branch Name Convention`**
 
@@ -106,6 +107,7 @@ if (age > 20) {
 - FIXME : 코드에 문제가 있어 수정해야한다.
 - REVIEW : 변경 가능성이 있거나 더 나은 방법이 있을 수 있음으로 리뷰가 필요한 코드를 의미.
 
+## Code Formatter 적용시 To Be Deleted
 ### `리터럴`
 
 문자열: "안녕하세요" 큰 따옴표로 입력한다.
@@ -145,9 +147,9 @@ const getName = () => "codestates"
 ### **`Folder & File Name Convention`**
 
 - Client
-  - aa
+  - To Be Discussed
 - Server
-  - bb
+  - To Be Discussed
 
 ### **`Node & npm version`**
 
