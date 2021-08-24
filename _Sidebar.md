@@ -9,5 +9,5 @@
   - [Wireframe](https://github.com/codestates/TFT-Guide/wiki/Wireframe)
   - UI Design  
   - Final App View  
-  - [API] (https://github.com/codestates/TFT-Guide/wiki/API)  
+  - [API](https://github.com/codestates/TFT-Guide/wiki/API)  
   - [FlowChart](https://github.com/codestates/TFT-Guide/wiki/FlowChart)  
