@@ -1,8 +1,24 @@
 ### **`Communication`**
-- 하루 한 번 이상 미팅 진행하기 :smile: 
-- 진행상황 공유하기 :handshake:
-- 팀원이 잘한 점 칭찬해주기 :clap: 
-- Discussion Driven Development :family_man_girl_boy: 
+- 하루 한 번 이상 미팅 진행하기 :smile:
+  - `오전 스크럼 회의` **09:00 ~ 09:30**
+    - 어제 무엇을 했는지 공유
+    - 오늘 할 일을 공유
+    - 개발을 진행하면서 어려운 점은 없는지 공유
+    - 최대한 짧고 간결하게 핵심만 공유할 것!!
+  - `코드 리뷰` **17:00 ~ 18:00**
+    - 핵심 logic을 공유
+    - 새로 배운 내용을 팀원들과 공유해도 좋다
+    - 개발진행 중 도움이 필요한 부분을 공유해도 좋다
+  - `기술 공유, study, 피드백, 트러블 슈팅` **00:00 ~ 24:00**
+    - 구글링을 해도 문제가 해결되지 않는 경우에는 끙끙 앓지 말고 팀원과 적극적으로 소통하자!
+- 수시로 진행상황 공유하기 :handshake:
+  - 개발이 잘 진행되고 있는지, 컨디션은 좋은지, 예상 소요시간 등
+- 팀원이 잘한 점 칭찬해주기 :clap:
+  - 대화의 시작은 긍정적인 단어와 함께하자!
+- **`Discussion Driven Development`** :family_man_girl_boy: 
+  - 의견 대립이 있을 때는 **`DDD`**
+  - 논리적으로, 이해하기 쉽게 의견을 전달한다
+  - 문제가 해결될 때까지 discussion을 한다
 
 ### **`Commit Message Convention`**
 - [커밋 컨벤션 참고링크](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  <br/>  
@@ -107,21 +123,6 @@ if (age > 20) {
 - FIXME : 코드에 문제가 있어 수정해야한다.
 - REVIEW : 변경 가능성이 있거나 더 나은 방법이 있을 수 있음으로 리뷰가 필요한 코드를 의미.
 
-## Code Formatter 적용시 To Be Deleted
-### `리터럴`
-
-문자열: "안녕하세요" 큰 따옴표로 입력한다.
-
-숫자:  정수,부동 소수점, 지수표현법을 이용한 정수를 사용한다
-
-배열: ["안녕하세요", "안녕하세요"]
-
-객체:  프로퍼티와 메소드를 구분하기 위해 띄어 쓴다.
-
-### `세미콜론`
-
-줄이 끝나는 지점에는 세미콜론을 찍어준다.
-
 ### **`Variable Name Convention`**
 
 - 변수 이름은 camel- case를 쓴다 ex)clientLogin
@@ -143,13 +144,25 @@ const getName = () => "codestates"
 
 - 앞에 행동과 뒤에 변하는 값을 넣는다. ex)getPropety, readGameStatus
 
-# TODO
 ### **`Folder & File Name Convention`**
 
 - Client
-  - To Be Discussed
+```
+/components/common/Link.js
+/components/forms/TextBox.js
+/components/layout/Navigation.js
+```
 - Server
-  - To Be Discussed
+```
+|-- app
+|   |-- controllers
+|   |   |-- postsController.js
+|   |   |-- sessionsController.js
+|   |   `-- usersController.js
+|   |-- models
+|   |   |-- post.js
+|   |   `-- user.js
+```
 
 ### **`Node & npm version`**
 
