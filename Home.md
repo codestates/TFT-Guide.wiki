@@ -1,4 +1,4 @@
-# `로고`
+# `TFT Guide`
 <img src="https://user-images.githubusercontent.com/80196999/131866159-b26e8ab4-8a74-4e15-b3e7-d9bb913d7ae5.png" width="300" height="300"/>
 
 # `About`
