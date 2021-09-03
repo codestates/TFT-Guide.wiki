@@ -23,7 +23,7 @@
 <summary>민병대 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>
 <br/>
 
-- **Position** : Full-Stack
+- **Position** : Front-End 
 - **Contribution**
   - Search 페이지 제작
   - 정적 데이터 영한 번역
@@ -32,7 +32,7 @@
 <summary>정지찬 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>  
 <br/>
 
-- **Position** : Full-Stack
+- **Position** : Front-End
 - **Contribution**
   - FE / 로그인 페이지
     - Google OAuth 
