@@ -4,7 +4,7 @@
 
 - **Position** : Back-End, 팀장  
 - **Contribution**
-  - 작업내용1
+  - 
   - 작업내용2
   - 작업내용3
 </details>
@@ -34,9 +34,14 @@
 
 - **Position** : Front-End
 - **Contribution**
-  - 작업내용1
-  - 작업내용2
-  - 작업내용3
+  - FE / 로그인 페이지
+    - Google OAuth 
+  - FE / 메인 페이지
+    - 덱 빌드 & 저장
+    - 드래그 앤 드롭
+  - FE / 다크모드
+  - BE / DB 스키마 설계
+  - BE / 컨트롤러(CRUD) 구현
 </details>
 
 
