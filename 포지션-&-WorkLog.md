@@ -14,9 +14,10 @@
 
 - **Position** : Front-End
 - **Contribution**
-  - 작업내용1
-  - 작업내용2
-  - 작업내용3
+  - FE / 마이덱 페이지
+    - 저장된 덱 불러오기
+    - 덱 챔피언과 트레잇 표시
+  - FE / 페이지 디자인 & CSS
 </details>
 <details>
 <summary>민병대 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>
