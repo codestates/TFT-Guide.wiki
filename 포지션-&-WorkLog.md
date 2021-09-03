@@ -23,7 +23,7 @@
 <summary>민병대 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>
 <br/>
 
-- **Position** : Front-End
+- **Position** : Full-Stack
 - **Contribution**
   - Search 페이지 제작
   - 정적 데이터 영한 번역
