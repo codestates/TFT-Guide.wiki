@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/TFT-Guide/wiki/Requirements)
   - [DB schema](https://github.com/codestates/TFT-Guide/wiki/DB-schema)  
   - [Wireframe](https://github.com/codestates/TFT-Guide/wiki/Wireframe)
-  - Final App View  
+  - [Final App View](https://github.com/codestates/TFT-Guide/wiki/Final-App-View)  
   - [API](https://github.com/codestates/TFT-Guide/wiki/API)  
   - [FlowChart](https://github.com/codestates/TFT-Guide/wiki/FlowChart)  
 ## :thinking: 트러블 슈팅
