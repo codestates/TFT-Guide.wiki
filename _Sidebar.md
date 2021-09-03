@@ -5,9 +5,7 @@
 ## :art: 기획
   - [Requirements](https://github.com/codestates/TFT-Guide/wiki/Requirements)
   - [DB schema](https://github.com/codestates/TFT-Guide/wiki/DB-schema)  
-  - Prototype  
   - [Wireframe](https://github.com/codestates/TFT-Guide/wiki/Wireframe)
-  - UI Design  
   - Final App View  
   - [API](https://github.com/codestates/TFT-Guide/wiki/API)  
   - [FlowChart](https://github.com/codestates/TFT-Guide/wiki/FlowChart)  
