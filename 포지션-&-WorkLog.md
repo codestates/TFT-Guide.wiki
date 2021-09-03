@@ -32,7 +32,7 @@
 <summary>정지찬 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>  
 <br/>
 
-- **Position** : Front-End
+- **Position** : Full-Stack
 - **Contribution**
   - FE / 로그인 페이지
     - Google OAuth 
