@@ -7,7 +7,7 @@ TFT를 시작하고 싶은데 어떻게 할지 모를 때.<br><br>
 당신의 승리에는 가이드가 필요합니다!<br><br>
 초보자를 위한 승리 서포터, TFT-Guide입니다. 
 
-# `배포주소`
-- TODO
+# `배포`
+- [TFT-Guide](http://tft-guide.s3-website.ap-northeast-2.amazonaws.com/)
 
 # `시연`
