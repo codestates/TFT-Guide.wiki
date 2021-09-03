@@ -11,10 +11,3 @@ MyDeck  |  Search
 Darkmode  |  
 --- |
 ![darkmode](https://user-images.githubusercontent.com/38288479/131941331-d0ae0fc2-b495-4fe4-8fef-20a1f66596c8.gif)  |
-
-
-  
-
-
-
-
