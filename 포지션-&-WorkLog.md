@@ -5,8 +5,8 @@
 - **Position** : Back-End, 팀장  
 - **Contribution**
   - 
-  - 작업내용2
-  - 작업내용3
+  - 챔피언 추천 로직 구현
+  - matchHistory, deck crud api 구현
 </details>
 <details>
 <summary>김호진 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>  
