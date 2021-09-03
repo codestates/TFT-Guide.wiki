@@ -24,9 +24,8 @@
 
 - **Position** : Front-End
 - **Contribution**
-  - 작업내용1
-  - 작업내용2
-  - 작업내용3
+  - Search 페이지 제작
+  - 정적 데이터 영한 번역
   </details>
 <details>
 <summary>정지찬 <img src="https://img.shields.io/badge/-Front--End-blue"/></summary>  
